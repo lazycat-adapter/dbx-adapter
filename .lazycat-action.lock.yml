@@ -1,175 +1,153 @@
 version: 2
 source:
     kind: git
-    version: 0.6.85
-    ref: refs/tags/v0.6.85
-    revision: 98d85d34e7c9213fc0508220984380da577523a1
-    tag: v0.6.85
-fingerprint: sha256:9599c187ca4db3e88620a9f37d93fefa3b0f3274feca28ee4d90cc34f1de5090
-status: submitted
+    version: 0.6.86
+    ref: refs/tags/v0.6.86
+    revision: 9969a1d3c8dc77cd998a944e8b902832c2fd2c60
+    tag: v0.6.86
+fingerprint: sha256:db3d1c657bc3aec66ccc2120b69abf21dcbebf14759ff733ecdd020541e5eca4
+status: packaged
 images:
     - id: dbx
-      source_ref: docker.io/t8y2/dbx:0.6.85@sha256:392593a20f04badca4d2655657a4988a5799538b305509454698845dda5f80c4
-      source_digest: sha256:392593a20f04badca4d2655657a4988a5799538b305509454698845dda5f80c4
-      runtime_ref: registry.lazycat.cloud/peter/t8y2/dbx:f00190fced5015e8
+      source_ref: docker.io/t8y2/dbx:0.6.86@sha256:50d7870b864f0b90f306bcd234a2563739afd452cf9a31ef3ed21f8b637ce25c
+      source_digest: sha256:50d7870b864f0b90f306bcd234a2563739afd452cf9a31ef3ed21f8b637ce25c
+      runtime_ref: registry.lazycat.cloud/peter/t8y2/dbx:53b54de2198954de
 application:
     package: cloud.lazycat.app.dbx
-    version: 0.6.85
-    lpk_sha256: 45f3b7154ac09c8280e8c17fe0ed87779127ae9f3102d003080d3c563ab6fac8
+    version: 0.6.86
+    lpk_sha256: 4a0553abb703c87daec54e04b4ffd675f213c41752abf2a8918ea9252b53c312
     changelog: |-
-        Upstream 0.6.85
+        Upstream 0.6.86
         ### 赞助信息
 
-        - ModelGo 通过一个 API Key 接入 Claude、GPT、Gemini、DeepSeek 等模型，兼容 OpenAI 和 Anthropic 接口，并提供用量统计和预算管理。[访问 ModelGo](https://modelgo.ai/?utm_source=dbx&utm_medium=sponsorship&utm_campaign=app&utm_adgroup=provider)
+        - [华龙算力](https://dbx.hualong.online/) 新上加油包，88 元得 628 美元 GPT 模型额度，元旦活动已经开启～ [点此访问](https://dbx.hualong.online/)
 
         ### 新功能
 
-        - 从侧栏直接打开当前选中的对象分组 (@ThugKd) (PR [#17528](https://github.com/t8y2/dbx/pull/17528))
-        - 创建 Kafka 主题时可设置副本因子 (@ThugKd) (PR [#16908](https://github.com/t8y2/dbx/pull/16908))
-        - 外部 SQL 文件支持按修改时间排序 (@ThugKd) (PR [#17513](https://github.com/t8y2/dbx/pull/17513))
-        - Elasticsearch SQL 补全支持索引别名 (@ThugKd) (PR [#16736](https://github.com/t8y2/dbx/pull/16736))
-        - Elasticsearch 侧栏支持查询索引别名 (@ThugKd) (PR [#16911](https://github.com/t8y2/dbx/pull/16911))
-        - 标签页支持按最近使用顺序排列 (@ThugKd) (PR [#17555](https://github.com/t8y2/dbx/pull/17555))
-        - 可批量为所选数据列设置固定宽度 (@ThugKd) (PR [#17563](https://github.com/t8y2/dbx/pull/17563))
-        - 连接分组菜单支持展开和折叠分组 (@ThugKd) (PR [#17517](https://github.com/t8y2/dbx/pull/17517))
-        - 结构对比支持逐行填写表名过滤正则 (@ThugKd) (PR [#16938](https://github.com/t8y2/dbx/pull/16938))
-        - SQL 编辑器的文件选择器支持一次打开多个脚本 (@ThugKd) (PR [#16729](https://github.com/t8y2/dbx/pull/16729))
-        - 可从 MongoDB 文档浏览器打开集合字段 (@ThugKd) (PR [#16749](https://github.com/t8y2/dbx/pull/16749))
-        - 快速打开支持限定在指定数据库内搜索 (@ThugKd) (PR [#16721](https://github.com/t8y2/dbx/pull/16721))
-        - Redis 键详情支持对列表和有序集合执行查询 (@ThugKd) (PR [#17570](https://github.com/t8y2/dbx/pull/17570))
-        - 结构对比结果支持按对象名、列名或注释查找对象 (@ThugKd) (PR [#16942](https://github.com/t8y2/dbx/pull/16942))
-        - 日期和时间范围筛选新增日期与时间选择器 (@ThugKd) (PR [#16921](https://github.com/t8y2/dbx/pull/16921))
-        - 可从查询结果表头复制 ADD COLUMN 语句 (@ThugKd) (PR [#16945](https://github.com/t8y2/dbx/pull/16945))
-        - 按住鼠标右键拖动即可浏览数据行 (@ThugKd) (PR [#16910](https://github.com/t8y2/dbx/pull/16910))
-        - 窗口失焦时可接收慢查询成功通知 (@ThugKd) (PR [#16932](https://github.com/t8y2/dbx/pull/16932))
-        - 数据表格支持为枚举值配置显示标签 (@ThugKd) (PR [#17572](https://github.com/t8y2/dbx/pull/17572))
-        - 可在提交数据修改前通过对话框预览待保存的变更 (@ThugKd) (PR [#16937](https://github.com/t8y2/dbx/pull/16937))
-        - OceanBase 连接支持解析 OBClient 连接参数 (@ThugKd) (PR [#16459](https://github.com/t8y2/dbx/pull/16459))
-        - PostgreSQL 编辑器支持折叠以美元符号定界的 DO 代码块
-        - AI 设置新增 ModelGo 供应商
-        - SUNDB 侧栏支持查看序列、注释和 CREATE SEQUENCE 定义 (@zipg) (PR [#17652](https://github.com/t8y2/dbx/pull/17652))
-        - 数据传输支持设置任务开始后是否自动关闭窗口 (@zipg) (PR [#17678](https://github.com/t8y2/dbx/pull/17678))
-        - MySQL 查询遇到排序规则冲突时，可查看会话字符集并编辑连接参数 (@zipg) (PR [#17685](https://github.com/t8y2/dbx/pull/17685))
-        - MQTT 支持按连接设置消息保留并复制消息内容 (@zipg) (PR [#17679](https://github.com/t8y2/dbx/pull/17679))
-        - Redis 键搜索支持筛选已加载的结果 (@ThugKd) (PR [#17574](https://github.com/t8y2/dbx/pull/17574))
-        - 列查找结果支持复制列名 (@ThugKd) (PR [#17622](https://github.com/t8y2/dbx/pull/17622))
-        - 可从 PostgreSQL 侧栏打开序列属性 (@ThugKd) (PR [#17621](https://github.com/t8y2/dbx/pull/17621))
-        - SQL 编辑器支持折叠 PostgreSQL 和 MySQL 的显式事务块 (@ThugKd) (PR [#17658](https://github.com/t8y2/dbx/pull/17658))
-        - 侧栏支持查看并打开表约束 (@eryajf) (PR [#17582](https://github.com/t8y2/dbx/pull/17582))
-        - SQL 编辑器支持高亮成对的过程式 IF 关键字 (@ThugKd) (PR [#17647](https://github.com/t8y2/dbx/pull/17647))
-        - PostgreSQL 数组可在单元格详情中预览和编辑 (@ThugKd) (PR [#17644](https://github.com/t8y2/dbx/pull/17644))
-        - SQL 编辑器支持跳转到派生表的列定义 (@ThugKd) (PR [#17520](https://github.com/t8y2/dbx/pull/17520))
-        - AI 供应商设置支持选择默认模型 (@ThugKd) (PR [#17518](https://github.com/t8y2/dbx/pull/17518))
-        - 数据表格支持连续分页，在已有结果后追加下一页 (@ThugKd) (PR [#17530](https://github.com/t8y2/dbx/pull/17530))
-        - 数据字典支持导出为 Word (@ThugKd) (PR [#17515](https://github.com/t8y2/dbx/pull/17515))
-        - 创建 Kafka 主题时可同时设置主题配置 (@ThugKd) (PR [#16451](https://github.com/t8y2/dbx/pull/16451))
-        - 数据对比支持并排查看差异 (@ThugKd) (PR [#16734](https://github.com/t8y2/dbx/pull/16734))
-        - 工作区空白处新增上下文菜单操作 (@ThugKd) (PR [#17659](https://github.com/t8y2/dbx/pull/17659))
-        - Web 版支持在部署时自定义登录页名称和标志 (@ThugKd) (PR [#16919](https://github.com/t8y2/dbx/pull/16919))
-        - SQL Server 编辑器支持补全 EXEC 存储过程参数 (@ThugKd) (PR [#17628](https://github.com/t8y2/dbx/pull/17628))
-        - 侧栏支持仅搜索当前选中的数据库 (@ThugKd) (PR [#16714](https://github.com/t8y2/dbx/pull/16714))
-        - 双行标签分组可选择跟随侧栏选中的连接 (@ThugKd) (PR [#16941](https://github.com/t8y2/dbx/pull/16941))
-        - 导入数据前可预览建表 SQL (@ThugKd) (PR [#16469](https://github.com/t8y2/dbx/pull/16469))
-        - 可从 Elasticsearch 索引映射查看器准备添加字段 (@ThugKd) (PR [#16943](https://github.com/t8y2/dbx/pull/16943))
-        - MySQL 支持导出用于替换例程的脚本 (@ThugKd) (PR [#17577](https://github.com/t8y2/dbx/pull/17577))
-        - MongoDB 集合文档支持全页 JSON 视图 (@ThugKd) (PR [#16907](https://github.com/t8y2/dbx/pull/16907))
-        - 支持搜索打开和最近关闭的标签页 (@ThugKd) (PR [#16740](https://github.com/t8y2/dbx/pull/16740))
-        - MQTT 发布主题会保留最近 50 条历史供选择 (@ma123456mai) (PR [#17431](https://github.com/t8y2/dbx/pull/17431))
-        - Kingbase 侧栏支持显示 Schema 注释 (@CN-Scars) (PR [#17070](https://github.com/t8y2/dbx/pull/17070))
-        - 侧栏支持为数据库和 Schema 设置本地别名 (@ThugKd) (PR [#16944](https://github.com/t8y2/dbx/pull/16944))
-        - 查询结果支持显示在 SQL 编辑器右侧 (@ThugKd) (PR [#17523](https://github.com/t8y2/dbx/pull/17523))
-        - 新增 PolarDB PostgreSQL 兼容模式连接 (@sudacc1208) (PR [#17135](https://github.com/t8y2/dbx/pull/17135))
-        - SUNDB 支持编辑序列属性、预览 DDL 并在重置下一个取值前确认 (@zipg) (PR [#17741](https://github.com/t8y2/dbx/pull/17741))
-        - 所选查询结果可批量导出全部行到 XLSX (@zipg) (PR [#17765](https://github.com/t8y2/dbx/pull/17765))
-        - MySQL 高级连接设置可限制跨标签共享连接池的连接数 (@zipg) (PR [#17751](https://github.com/t8y2/dbx/pull/17751))
-        - Redis 支持跨数据库传输键，并支持导出和还原备份
-        - 插件调用 AI 生成时可单独指定推理强度 (@Abeautifulsnow) (PR [#17616](https://github.com/t8y2/dbx/pull/17616))
+        - 可在不同结果标签页中并行执行互相独立的查询。 (contributed by @HandSonic) (PR [#18012](https://github.com/t8y2/dbx/pull/18012))
+        - SQL 脚本支持按连接指令预览每段的目标连接并分段执行。 (contributed by @HandSonic) (PR [#18006](https://github.com/t8y2/dbx/pull/18006))
+        - 可选中多份查询结果进行对比。 (contributed by @ThugKd) (PR [#17843](https://github.com/t8y2/dbx/pull/17843))
+        - 查询结果支持按字段查看已加载数据的统计信息。 (contributed by @ThugKd) (PR [#16927](https://github.com/t8y2/dbx/pull/16927))
+        - 可直接从当前查询生成视图草稿。 (contributed by @ThugKd) (PR [#17864](https://github.com/t8y2/dbx/pull/17864))
+        - 对象源码编辑器会高亮改动行，保存前可预览差异。 (contributed by @Alicecs888) (PR [#18095](https://github.com/t8y2/dbx/pull/18095))
+        - SQL 编辑器支持用键盘跳转到对象定义。 (contributed by @ThugKd) (PR [#16709](https://github.com/t8y2/dbx/pull/16709))
+        - 按住 Ctrl 或 Cmd 点击表名，可直接打开表结构编辑器。 (contributed by @Alicecs888) (PR [#18039](https://github.com/t8y2/dbx/pull/18039))
+        - 可从侧栏将 Schema 名称拖入 SQL 编辑器。 (contributed by @Alicecs888) (PR [#18088](https://github.com/t8y2/dbx/pull/18088))
+        - SQL 补全提示可查看字段类型和键信息。 (contributed by @ThugKd) (PR [#17907](https://github.com/t8y2/dbx/pull/17907))
+        - 编辑器可淡化简单 CTE 和派生表中未使用的输出列。 (contributed by @ThugKd) (PR [#16923](https://github.com/t8y2/dbx/pull/16923))
+        - SQL 格式化可选择让 JOIN 与 FROM 对齐。 (contributed by @ThugKd) (PR [#17901](https://github.com/t8y2/dbx/pull/17901))
+        - SQL 库支持撤销文件删除和移动操作。 (contributed by @ThugKd) (PR [#17920](https://github.com/t8y2/dbx/pull/17920))
+        - SQL 草稿可直接保存到指定文件夹。 (contributed by @ThugKd) (PR [#16481](https://github.com/t8y2/dbx/pull/16481))
+        - SQL 库中的文件可复制到系统剪贴板。 (contributed by @eryajf) (PR [#17830](https://github.com/t8y2/dbx/pull/17830))
+        - 导入表数据前可预览将要执行的写入 SQL。 (contributed by @ThugKd) (PR [#16755](https://github.com/t8y2/dbx/pull/16755))
+        - 复制字段时可比较并同步字段类型。 (contributed by @ThugKd) (PR [#17838](https://github.com/t8y2/dbx/pull/17838))
+        - 批量删除表时可选择遇到错误后继续处理其余表。 (contributed by @Alicecs888) (PR [#18091](https://github.com/t8y2/dbx/pull/18091))
+        - 数据字典支持导出为 HTML。 (contributed by @CSXFanMeng) (PR [#17487](https://github.com/t8y2/dbx/pull/17487))
+        - 可开启点击列名筛选结果的功能。 (contributed by @ThugKd) (PR [#17899](https://github.com/t8y2/dbx/pull/17899))
+        - 鼠标悬停在显示不全的单元格上时可预览完整文本。 (contributed by @ThugKd) (PR [#17841](https://github.com/t8y2/dbx/pull/17841))
+        - 智能复制多列数据时可选择输出格式。 (contributed by @ThugKd) (PR [#17529](https://github.com/t8y2/dbx/pull/17529))
+        - 以新增行方式粘贴数据时可指定起始列。 (contributed by @ThugKd) (PR [#16925](https://github.com/t8y2/dbx/pull/16925))
+        - 可为查看行和单元格详情的操作设置快捷键。 (contributed by @ThugKd) (PR [#17854](https://github.com/t8y2/dbx/pull/17854))
+        - 表头和行号可按连接颜色、生产环境保护范围着色。 (contributed by @HandSonic) (PR [#17989](https://github.com/t8y2/dbx/pull/17989))
+        - 支持按像素调整数据表格的行内垂直边距。 (contributed by @Alicecs888) (PR [#17881](https://github.com/t8y2/dbx/pull/17881))
+        - 连接和分组支持按拼音首字母搜索。 (contributed by @Baimuyua) (PR [#17166](https://github.com/t8y2/dbx/pull/17166))
+        - 可为单个数据库设置表名过滤规则。 (contributed by @ThugKd) (PR [#17939](https://github.com/t8y2/dbx/pull/17939))
+        - 侧栏搜索可限定在连接树中已展开的分支。 (contributed by @HandSonic) (PR [#17988](https://github.com/t8y2/dbx/pull/17988))
+        - 可在搜索结果中保留未连接的连接和未打开的数据库。 (contributed by @HandSonic) (PR [#18004](https://github.com/t8y2/dbx/pull/18004))
+        - 可按名称定位对象，并保留当前列表中的其他对象。 (contributed by @ThugKd) (PR [#17522](https://github.com/t8y2/dbx/pull/17522))
+        - 点击连接树中的对象分组可打开相应的对象列表。 (contributed by @ThugKd) (PR [#17650](https://github.com/t8y2/dbx/pull/17650))
+        - 支持重新连接数据库并保留已打开的查询标签页。 (contributed by @ThugKd) (PR [#17855](https://github.com/t8y2/dbx/pull/17855))
+        - 连接树可启用 Emacs 风格的键盘导航。 (contributed by @ThugKd) (PR [#17862](https://github.com/t8y2/dbx/pull/17862))
+        - 可指定随 DBX 启动的 SSH 端口转发。 (contributed by @ThugKd) (PR [#17917](https://github.com/t8y2/dbx/pull/17917))
+        - 可设置启动 DBX 时直接进入系统托盘。 (contributed by @ThugKd) (PR [#16478](https://github.com/t8y2/dbx/pull/16478))
+        - 可设置退出 DBX 时自动关闭所有活动连接。 (contributed by @Alicecs888) (PR [#17994](https://github.com/t8y2/dbx/pull/17994))
+        - 可自定义连接和标签页悬停提示的显示延时。 (contributed by @Alicecs888) (PR [#17995](https://github.com/t8y2/dbx/pull/17995))
+        - 窗口右上角的控制按钮可切换为红绿灯样式。 (contributed by @Alicecs888) (PR [#17993](https://github.com/t8y2/dbx/pull/17993))
+        - 插件中心新增可自定义的全局快捷键。 (contributed by @AndreasK79) (PR [#18032](https://github.com/t8y2/dbx/pull/18032))
+        - 支持关闭驱动更新提醒。 (contributed by @ThugKd) (PR [#17835](https://github.com/t8y2/dbx/pull/17835))
+        - Web 版设置中可手动同步代码片段。 (contributed by @ThugKd) (PR [#16474](https://github.com/t8y2/dbx/pull/16474))
+        - MCP 支持按连接分组 ID 或路径限制进程可见的连接。 (contributed by @HandSonic) (PR [#18010](https://github.com/t8y2/dbx/pull/18010))
+        - MCP 支持通过本地 stdio 执行指定目录中的 SQL 文件。 (contributed by @HandSonic) (PR [#18007](https://github.com/t8y2/dbx/pull/18007))
+        - PostgreSQL 可在表属性中管理权限。 (contributed by @ThugKd) (PR [#16738](https://github.com/t8y2/dbx/pull/16738))
+        - Oracle 和 OceanBase Oracle 执行存储过程和函数时可使用默认参数、查看返回值和分页游标结果，编译错误可从消息跳转到源码行。 (contributed by @efeire) (PR [#17488](https://github.com/t8y2/dbx/pull/17488))
+        - Oracle 密码过期时可在连接过程中重设密码。 (contributed by @Ezreal-byte) (PR [#17871](https://github.com/t8y2/dbx/pull/17871))
+        - Oracle 可在字段列表中移除主键约束。 (contributed by @Alicecs888) (PR [#18093](https://github.com/t8y2/dbx/pull/18093))
+        - SQL Server 支持按源码搜索存储过程、视图和函数。 (contributed by @HandSonic) (PR [#18013](https://github.com/t8y2/dbx/pull/18013))
+        - SQL Server 侧栏可查看数据库状态。 (contributed by @ThugKd) (PR [#17912](https://github.com/t8y2/dbx/pull/17912))
+        - 导入 SQL 文件时可新建 SQLite 目标数据库。 (contributed by @ThugKd) (PR [#17863](https://github.com/t8y2/dbx/pull/17863))
+        - ClickHouse 支持在服务端筛选查询结果。 (contributed by @ThugKd) (PR [#17923](https://github.com/t8y2/dbx/pull/17923))
+        - GoldenDB 支持以表格形式展示查询执行计划。 (contributed by @ThugKd) (PR [#17936](https://github.com/t8y2/dbx/pull/17936))
+        - DuckDB 支持展开以美元符号开头的会话变量。 (contributed by @coloraven) (PR [#17824](https://github.com/t8y2/dbx/pull/17824))
+        - MongoDB 可直接编辑 JSON 文档，并从侧栏创建集合。 (contributed by @watchakorn-18k) (PR [#15638](https://github.com/t8y2/dbx/pull/15638))
+        - MongoDB 可按集合记住默认查询条件。 (contributed by @ThugKd) (PR [#17850](https://github.com/t8y2/dbx/pull/17850))
+        - Redis 可在只读表格中预览筛选后的键和限定长度的字符串值。 (contributed by @ThugKd) (PR [#16917](https://github.com/t8y2/dbx/pull/16917))
+        - Redis 键详情可在单独的标签页中打开。 (contributed by @ThugKd) (PR [#16733](https://github.com/t8y2/dbx/pull/16733))
+        - Elasticsearch 可从侧栏生成创建和删除索引的请求。 (contributed by @ThugKd) (PR [#16931](https://github.com/t8y2/dbx/pull/16931))
+        - Kafka 支持用本地 Protobuf 定义预览消息内容。 (contributed by @ThugKd) (PR [#16926](https://github.com/t8y2/dbx/pull/16926))
+        - MQTT 可在实时图表中跟踪订阅消息里的数值字段。 (contributed by @ThugKd) (PR [#16924](https://github.com/t8y2/dbx/pull/16924))
 
         ### 改进
 
-        - 提高深色模式下侧栏搜索框所选文本的对比度 (@ThugKd) (PR [#16929](https://github.com/t8y2/dbx/pull/16929))
-        - 结构同步的最终部署对话框显示目标连接 (@ThugKd) (PR [#16939](https://github.com/t8y2/dbx/pull/16939))
-        - 数据表格的条件输入框和 DDL 视图沿用 SQL 编辑器字体 (@ThugKd) (PR [#17568](https://github.com/t8y2/dbx/pull/17568))
-        - SQL 收藏库按连接分组时显示数据库名称 (@ThugKd) (PR [#16934](https://github.com/t8y2/dbx/pull/16934))
-        - 新建索引时将操作定位在索引列表 (@ThugKd) (PR [#17575](https://github.com/t8y2/dbx/pull/17575))
-        - TiDB 表结构编辑器提供 VECTOR 列类型 (@ThugKd) (PR [#17524](https://github.com/t8y2/dbx/pull/17524))
-        - SQLite 表重建预览会标明保留的备份 (@ThugKd) (PR [#17527](https://github.com/t8y2/dbx/pull/17527))
-        - 列注释较长时仍可看清数据表格的字段类型 (@ThugKd) (PR [#16930](https://github.com/t8y2/dbx/pull/16930))
-        - 查询结果视图实时显示批处理进度 (@ThugKd) (PR [#17564](https://github.com/t8y2/dbx/pull/17564))
-        - MQTT 主题筛选包含消息历史中的主题 (@ThugKd) (PR [#17558](https://github.com/t8y2/dbx/pull/17558))
-        - MQTT 连接入口可以直接打开控制台 (@ma123456mai) (PR [#17410](https://github.com/t8y2/dbx/pull/17410))
-        - 数据传输按表显示行数进度并在切换表时重置计数 (@ThugKd) (PR [#16936](https://github.com/t8y2/dbx/pull/16936))
-        - SQL Server 的链接服务器可按需预加载 (@ThugKd) (PR [#16750](https://github.com/t8y2/dbx/pull/16750))
-        - 增强连接树中定位结果的高亮 (@chukui2005) (PR [#17334](https://github.com/t8y2/dbx/pull/17334))
-        - 单行转置视图支持切换到相邻记录 (@ThugKd) (PR [#17569](https://github.com/t8y2/dbx/pull/17569))
-        - Kingbase SQL 错误会保留服务器返回的位置 (@zipg) (PR [#17607](https://github.com/t8y2/dbx/pull/17607))
-        - 右键复制大量 SQL INSERT 时按剪贴板容量分批 (@zipg) (PR [#17612](https://github.com/t8y2/dbx/pull/17612))
-        - 麒麟和统信 UOS 的支持信息包含运行时和本地 APT 版本 (@zipg) (PR [#17677](https://github.com/t8y2/dbx/pull/17677))
-        - SAP HANA CSV 导入可使用 JDBC 预编译批处理 (@zipg) (PR [#17689](https://github.com/t8y2/dbx/pull/17689))
-        - 全局搜索可直接显示数据库范围并打开对象浏览器 (@ThugKd) (PR [#17531](https://github.com/t8y2/dbx/pull/17531))
-        - 表属性中的列列表直接显示列注释 (@ThugKd) (PR [#16700](https://github.com/t8y2/dbx/pull/16700))
-        - 查询编辑器切换连接时尽量保留当前数据库 (@ThugKd) (PR [#17557](https://github.com/t8y2/dbx/pull/17557))
-        - SQL 筛选预览沿用界面字体 (@ThugKd) (PR [#17673](https://github.com/t8y2/dbx/pull/17673))
-        - 侧栏搜索先显示匹配的数据库，再列出其中匹配的表 (@ThugKd) (PR [#17663](https://github.com/t8y2/dbx/pull/17663))
-        - 窄窗口中仍能操作结构对比的连接选择器 (@ThugKd) (PR [#17635](https://github.com/t8y2/dbx/pull/17635))
-        - 设置界面补充备用字体列表的填写提示 (@ThugKd) (PR [#17521](https://github.com/t8y2/dbx/pull/17521))
-        - 文本输入框支持命名风格转换快捷键 (@ThugKd) (PR [#17630](https://github.com/t8y2/dbx/pull/17630))
-        - 数据标签页的提示可显示已加载的表注释 (@ThugKd) (PR [#17625](https://github.com/t8y2/dbx/pull/17625))
-        - 可将数据列名拖入 WHERE 或 ORDER BY 条件 (@ThugKd) (PR [#17670](https://github.com/t8y2/dbx/pull/17670))
-        - 编辑器收窄时保持连接选择器可见 (@ThugKd) (PR [#17633](https://github.com/t8y2/dbx/pull/17633))
-        - 侧栏搜索结果可显示表大小 (@ThugKd) (PR [#17624](https://github.com/t8y2/dbx/pull/17624))
-        - 切换数据标签页后仍可查看批量保存进度 (@ThugKd) (PR [#16739](https://github.com/t8y2/dbx/pull/16739))
-        - 切换数据库时可沿用侧栏的对象名称过滤条件 (@ThugKd) (PR [#17666](https://github.com/t8y2/dbx/pull/17666))
-        - 连接列表可按组显示连接数并批量断开 (@haveqqq) (PR [#17390](https://github.com/t8y2/dbx/pull/17390))
-        - MySQL 通过 TCP 转发连接时可独立指定 TLS 服务端域名 (@Acd-kk) (PR [#17694](https://github.com/t8y2/dbx/pull/17694))
-        - SAP HANA 批量导入长文本和日期时间列时也可使用预编译语句 (@zipg) (PR [#17722](https://github.com/t8y2/dbx/pull/17722))
-        - 提高 MySQL、SAP HANA 和 PostgreSQL 表导入的默认批量大小，并提前对宽行分批 (@zipg) (PR [#17715](https://github.com/t8y2/dbx/pull/17715))
-        - 执行包含大量连续单行 INSERT 的 MySQL 脚本时减少网络往返 (@zipg) (PR [#17756](https://github.com/t8y2/dbx/pull/17756))
-        - Linux 支持信息显示桌面环境，并只列出一次发行版版本 (@furina1365) (PR [#17587](https://github.com/t8y2/dbx/pull/17587))
-        - 减少批量修改 SQL 目标设置时的重复处理，并缓解编辑器和 Kafka 操作卡顿
-        - 导出 MySQL 视图时跳过导出前的行数统计并及时显示进度 (@zipg) (PR [#17814](https://github.com/t8y2/dbx/pull/17814))
-        - 减少侧栏表搜索时的重复跟踪和缓存重建
-        - 对比 SQL Server 表结构时批量读取表元数据 (@DODOR-ddd) (PR [#17687](https://github.com/t8y2/dbx/pull/17687))
-        - 补全元数据可跨重启复用，并在读取时重新校验 (@one-word) (PR [#16585](https://github.com/t8y2/dbx/pull/16585))
-        - DuckDB 默认驱动升级至 1.5.6 (@ThugKd) (PR [#17849](https://github.com/t8y2/dbx/pull/17849))
+        - 可在双栏列表中管理可见的数据库和 Schema。 (contributed by @CSXFanMeng) (PR [#17486](https://github.com/t8y2/dbx/pull/17486))
+        - 侧栏右键菜单无需等待插件加载即可打开。
+        - 侧栏右键菜单为不同操作增加了专用图标。 (contributed by @ThugKd) (PR [#17657](https://github.com/t8y2/dbx/pull/17657))
+        - 侧栏中的只读连接使用锁图标标识。 (contributed by @Alicecs888) (PR [#17879](https://github.com/t8y2/dbx/pull/17879))
+        - 侧栏可独立于标签页控制连接颜色的显示。 (contributed by @ThugKd) (PR [#17834](https://github.com/t8y2/dbx/pull/17834))
+        - 对象搜索会记住最近的搜索内容。 (contributed by @ThugKd) (PR [#17629](https://github.com/t8y2/dbx/pull/17629))
+        - 侧栏搜索历史和操作按钮可适应较窄的面板。 (contributed by @zipg) (PR [#18079](https://github.com/t8y2/dbx/pull/18079))
+        - 表结构预览在表名旁显示已加载的表注释。 (contributed by @furina1365) (PR [#17770](https://github.com/t8y2/dbx/pull/17770))
+        - 表结构编辑器用“非空”标记必填字段。 (contributed by @HandSonic) (PR [#17984](https://github.com/t8y2/dbx/pull/17984))
+        - 在新标签页执行 SQL 时立即显示运行中的结果标签。 (contributed by @furina1365) (PR [#17847](https://github.com/t8y2/dbx/pull/17847))
+        - 按住导航修饰键并悬停时会高亮可跳转的 SQL 标识符。 (contributed by @ThugKd) (PR [#17910](https://github.com/t8y2/dbx/pull/17910))
+        - 自动生成的 SQL 模板和别名提示会遵循关键字大小写设置。 (contributed by @haveqqq) (PR [#17321](https://github.com/t8y2/dbx/pull/17321))
+        - 执行各方言的 DDL 后会刷新相关补全缓存。 (contributed by @Abeautifulsnow) (PR [#17191](https://github.com/t8y2/dbx/pull/17191))
+        - 编辑大型 SQL 文件时减少对未变动区域的重复扫描。 (contributed by @ThugKd) (PR [#17904](https://github.com/t8y2/dbx/pull/17904))
+        - 降低查询结果处理和大批量数据操作的开销。
+        - 优化数据表格的行处理，并修复对话框关闭时的状态清理问题。
+        - 提高表头中字段类型和注释的可读性。 (contributed by @ThugKd) (PR [#17844](https://github.com/t8y2/dbx/pull/17844))
+        - 可将列头工具设置为只在右键菜单中显示。 (contributed by @ThugKd) (PR [#17664](https://github.com/t8y2/dbx/pull/17664))
+        - 查询结果存在同名列时可选择当天不再提示。 (contributed by @zipg) (PR [#18076](https://github.com/t8y2/dbx/pull/18076))
+        - 紧凑筛选栏在空间足够时保留字段标签。 (contributed by @ThugKd) (PR [#17839](https://github.com/t8y2/dbx/pull/17839))
+        - 结果面板较窄时分页控件和状态信息会自动换行。 (contributed by @ThugKd) (PR [#17946](https://github.com/t8y2/dbx/pull/17946))
+        - 剪贴板对比界面使用与工作区一致的滚动条。 (contributed by @ThugKd) (PR [#17833](https://github.com/t8y2/dbx/pull/17833))
+        - 仅在当前活动标签页上显示关闭按钮。 (contributed by @gagan-baghel) (PR [#17866](https://github.com/t8y2/dbx/pull/17866))
+        - 侧栏多选时保持原有字重。 (contributed by @zxh126) (PR [#17991](https://github.com/t8y2/dbx/pull/17991))
+        - 导出文件的默认名称使用本地时间。 (contributed by @GGGODLIN) (PR [#18053](https://github.com/t8y2/dbx/pull/18053))
+        - 导出完成后如无法打开所在文件夹，可立即重试，成功后恢复完成提示。 (contributed by @ThugKd) (PR [#17848](https://github.com/t8y2/dbx/pull/17848))
+        - 延长离线导入错误提示的显示时间。 (contributed by @chukui2005) (PR [#17289](https://github.com/t8y2/dbx/pull/17289))
+        - WebDAV 同步设置支持一键清空，并能保存已清空的字段。 (contributed by @Alicecs888) (PR [#17966](https://github.com/t8y2/dbx/pull/17966))
+        - 代码片段同步会说明自动上传暂停的原因，并忽略已失效的上传响应。 (contributed by @HandSonic) (PR [#18029](https://github.com/t8y2/dbx/pull/18029))
+        - 缩短多种欧洲语言界面的归档标签。
+        - 缩短六种亚洲语言界面的归档标签。
+        - JDBC 连接可自动识别 Amazon Redshift 并使用对应的 SQL 方言。 (contributed by @siriusun) (PR [#17918](https://github.com/t8y2/dbx/pull/17918))
+        - SQLite 查询结果可显示字段的声明类型。 (contributed by @coimstark) (PR [#17977](https://github.com/t8y2/dbx/pull/17977))
+        - SQL Server 查询出错前发出的信息会按执行顺序显示。 (contributed by @xiaou61) (PR [#17953](https://github.com/t8y2/dbx/pull/17953))
+        - SQL Server 系统数据库可显示随系统提供的表。 (contributed by @shiwng) (PR [#18033](https://github.com/t8y2/dbx/pull/18033))
+        - 加快 MySQL 脚本中 INSERT IGNORE 和 INSERT SELECT 的执行，并逐条更新进度。 (contributed by @zipg) (PR [#18042](https://github.com/t8y2/dbx/pull/18042))
+        - DuckDB 的表和视图注释可在对象列表和补全提示中显示。 (contributed by @Summer-banli) (PR [#18077](https://github.com/t8y2/dbx/pull/18077))
+        - MongoDB 文档筛选框默认更宽，可拖动底边调整高度。 (contributed by @Alicecs888) (PR [#18089](https://github.com/t8y2/dbx/pull/18089))
+        - Kafka 消费者组列表支持悬停提示和调整列宽。 (contributed by @chukui2005) (PR [#17333](https://github.com/t8y2/dbx/pull/17333))
+        - MQTT 默认折叠较长的消息内容。 (contributed by @ThugKd) (PR [#17532](https://github.com/t8y2/dbx/pull/17532))
+        - 查询编辑器文档补充了 Vim 命令执行 SQL 时打开目标选择器的条件。 (contributed by @dienaso) (PR [#15745](https://github.com/t8y2/dbx/pull/15745))
+        - 项目说明新增阿拉伯语版本。 (contributed by @moamen-ui) (PR [#18098](https://github.com/t8y2/dbx/pull/18098))
 
         ### 修复
 
-        - 修复 MongoDB 文档嵌套字段过多时筛选字段选择器消失的问题 (@Q28) (PR [#17417](https://github.com/t8y2/dbx/pull/17417))
-        - 修复 Nacos 实例可用状态变化后列表顺序跳动的问题 (@furina1365) (PR [#17507](https://github.com/t8y2/dbx/pull/17507))
-        - 修复 SAP HANA 加载提示意外换行的问题 (@ThugKd) (PR [#17565](https://github.com/t8y2/dbx/pull/17565))
-        - 修复点击返回时已完成的 Oracle Data Pump 任务仍显示的问题 (@sberry007) (PR [#17311](https://github.com/t8y2/dbx/pull/17311))
-        - 修复 INSERT 提示刷新时编辑器选区位置计算不准的问题 (@ThugKd) (PR [#17573](https://github.com/t8y2/dbx/pull/17573))
-        - 修复接受可见的自定义 SQL 补全时选错候选项的问题 (@ThugKd) (PR [#17533](https://github.com/t8y2/dbx/pull/17533))
-        - 修复窗口恢复时执行中的查询意外停止的问题 (@ThugKd) (PR [#17554](https://github.com/t8y2/dbx/pull/17554))
-        - 修复切换对象类型后工具栏过滤器消失的问题 (@ThugKd) (PR [#16920](https://github.com/t8y2/dbx/pull/16920))
-        - 修复 MySQL 例程中的误报语法高亮 (@ThugKd) (PR [#17567](https://github.com/t8y2/dbx/pull/17567))
-        - 修复 MQTT 消息刷新间隔下拉菜单被遮挡的问题 (@ma123456mai) (PR [#17424](https://github.com/t8y2/dbx/pull/17424))
-        - 修复 Alt 加滚轮横向滚动到边界时事件传到外层的问题 (@xiaou61) (PR [#17253](https://github.com/t8y2/dbx/pull/17253))
-        - 修复固定单元格详情后空间数据预览溢出的问题 (@ThugKd) (PR [#16918](https://github.com/t8y2/dbx/pull/16918))
-        - 修复精确匹配的 SQL 片段在候选项还未更新时无法用空格展开的问题 (@ThugKd) (PR [#16935](https://github.com/t8y2/dbx/pull/16935))
-        - 修复无法在已折叠的 MySQL 侧栏分组中定位表的问题 (@ThugKd) (PR [#16455](https://github.com/t8y2/dbx/pull/16455))
-        - 修复电子表格内容无法粘贴至空表的问题 (@ThugKd) (PR [#17566](https://github.com/t8y2/dbx/pull/17566))
-        - 修复编辑 SQL 快捷操作模板后未按数据库范围展示的问题 (@dienaso) (PR [#17169](https://github.com/t8y2/dbx/pull/17169))
-        - 恢复默认数据库节点上缺失的存储过程操作 (@CN-Scars) (PR [#17430](https://github.com/t8y2/dbx/pull/17430))
-        - 修复导入时未使用已选目标表和出现重复取消操作的问题 (@thailoc-dev) (PR [#17293](https://github.com/t8y2/dbx/pull/17293))
-        - 修复覆盖粘贴已滚动的 SQL 脚本后首行不可见的问题 (@efeire) (PR [#17498](https://github.com/t8y2/dbx/pull/17498))
-        - 修复 DataGrip 风格将触发器声明逐词换行的问题 (@onenewcode) (PR [#17141](https://github.com/t8y2/dbx/pull/17141))
-        - 保留 SQL Server 存储过程 BEGIN 后紧接的空语句 (@dienaso) (PR [#17500](https://github.com/t8y2/dbx/pull/17500))
-        - 关闭标识符引号后，星号展开遵守该设置 (@dienaso) (PR [#17359](https://github.com/t8y2/dbx/pull/17359))
-        - 修正 StarRocks 位图函数和聚合函数的提示签名 (@ThugKd) (PR [#16940](https://github.com/t8y2/dbx/pull/16940))
-        - 修复 MongoDB 执行 SHOW COLLECTIONS 和 SHOW TABLES 失败的问题 (@ThugKd) (PR [#16710](https://github.com/t8y2/dbx/pull/16710))
-        - 修复 MQTT 编码下拉菜单遮挡当前选项的问题 (@ma123456mai) (PR [#17419](https://github.com/t8y2/dbx/pull/17419))
-        - 修复 HTTP 隧道发送空会话请求时缺少 Content-Length 的问题 (@xuhao1120) (PR [#17503](https://github.com/t8y2/dbx/pull/17503))
-        - 修复 PostgreSQL 外部表查询使用不适用的行定位符的问题
-        - 修复 PostgreSQL 服务端错误缺少严重级别字段时无法显示的问题
-        - 修复备份进程读取凭据失败和快照提前回滚的问题 (@zipg) (PR [#17626](https://github.com/t8y2/dbx/pull/17626))
-        - 修复拖选 SQL 时输入内容可能仍插在旧光标位置的问题
-        - 修复 SQL 和 MyBatis 语句中的 XML 比较表达式被误诊断的问题
-        - 修复 Kingbase 连接的 SCRAM-SM3 认证协商 (@zipg) (PR
+        - 手动事务中的语句执行失败后，仍可查看此前已返回的部分结果。 (contributed by @Abeautifulsnow) (PR [#17877](https://github.com/t8y2/dbx/pull/17877))
+        - 使用选中 SQL 中的注释作为结果标题时，标题与实际执行范围保持一致。 (contributed by @dienaso) (PR [#17270](https://github.com/t8y2/dbx/pull/17270))
+        - JOIN 的 ON 条件补全不再漏掉两表中可关联的同名字段。 (contributed by @ThugKd) (PR [#17837](https://github.com/t8y2/dbx/pull/17837))
+        - 修复多表查询补全遗漏以及跨 Schema 插入表名不正确的问题。 (contributed by @sudacc1208) (PR [#17957](https://github.com/t8y2/dbx/pull/17957))
+        - 表名与列名相同时，列补全提示可正确显示列注释。 (contributed by @ThugKd) (PR [#17943](https://github.com/t8y2/dbx/pull/17943))
+        - 修复编辑器悬停窗口无法正常滚动和固定的 DDL 缺少高亮的问题。 (contributed by @HandSonic) (PR [#18002](https://github.com/t8y2/dbx/pull/18002))
+        - 跳转到指定行的快捷键只作用于当前活动面板。 (contributed by @xenogamer0) (PR [#17860](https://github.com/t8y2/dbx/pull/17860))
+        - 开启大写锁定时仍可使用自定义快捷键。 (contributed by @caiyq925-cell) (PR [#17121](https://github.com/t8y2/dbx/pull/17121))
+        - macOS 行注释快捷键可识别当前键盘布局输入的斜杠。 (contributed by @ThugKd) (PR [#17941](https://github.com/t8y2/dbx/pull/17941))
+        - 修复 SQL 行缩进较深时函数名高亮可能卡顿的问题。 (contributed by @qzwzqty) (PR [#17059](https://github.com/t8y2/dbx/pull/17059))
+        - 判断查询结果是否可编辑时，块注释两侧的 SQL 标记不再被拼接。 (contributed by @akhandagrwl-29) (PR [#18023](https://github.com/t8y2/dbx/pull/18023))
+        - 修复拆分 MERGE 语句时将 WHEN MATCHED 条件与后续操作分开
 
         …
-packaged_at: 2026-12-25T11:50:56.114223924Z
+packaged_at: 2026-12-29T13:08:18.295147842Z
 reviews:
     - id: 26274
       source:

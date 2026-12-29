@@ -16,8 +16,8 @@ application:
 services:
   dbx:
     # 发布时由 sync.sh 的 copy-image 改写成带内容 tag 的官方引用
-    # upstream: docker.io/t8y2/dbx:0.6.85@sha256:392593a20f04badca4d2655657a4988a5799538b305509454698845dda5f80c4
-    image: registry.lazycat.cloud/peter/t8y2/dbx:f00190fced5015e8
+    # upstream: docker.io/t8y2/dbx:0.6.86@sha256:50d7870b864f0b90f306bcd234a2563739afd452cf9a31ef3ed21f8b637ce25c
+    image: registry.lazycat.cloud/peter/t8y2/dbx:53b54de2198954de
     environment:
       - DBX_DATA_DIR=/app/data
       - DBX_PORT=4224
